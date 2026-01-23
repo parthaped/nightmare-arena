@@ -1,16 +1,42 @@
-# React + Vite
+# Nightmare Arena 🕹️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fast-paced, Quake-inspired arena shooter built with **React + Vite**.  
+Fight endless waves of enemies in a dark, immersive environment with real-time audio effects and responsive controls.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎮 Features
 
-## React Compiler
+- ⚔️ Endless wave-based enemy system
+- 🔊 Custom sound manager using Web Audio API
+- 🧠 Progressive difficulty scaling
+- 🎯 Real-time HUD (health, waves, score)
+- 🖥️ Smooth controls optimized for keyboard & mouse
+- ⚡ Built entirely in React (single-page game architecture)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖼️ Demo Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Nightmare Arena Demo](./screenshots/demo.png)
+
+> *In-game screenshot showing the arena, HUD, and enemies*
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React + Vite
+- **Rendering:** Three.js
+- **Audio:** Web Audio API
+- **Language:** JavaScript (ES6+)
+- **Build Tool:** Vite
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/nightmare-arena.git
+cd nightmare-arena
